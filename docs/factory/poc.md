@@ -12,7 +12,8 @@ Whether Optio and NoVibe are a good combination to start a factory:
 
 ## Setup
 
-TODO
+Optio set up by hand on a new host. The factory's first job is `optio-host`, the OpenTofu module
+for that host, built on what agentbox already has.
 
 ## What we watch
 
