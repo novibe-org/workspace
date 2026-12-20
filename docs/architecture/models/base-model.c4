@@ -1,0 +1,27 @@
+specification {
+  element person
+  element system
+  element external
+}
+
+model {
+  developer = person 'Developer' {
+    description 'Drives features across the org\'s repos with coding agents.'
+  }
+
+  factory = system 'Factory' {
+    description 'Takes a feature to pull requests in every repo it touches. Its building blocks are still open.'
+  }
+
+  github = external 'GitHub' {
+    description 'Hosts the org\'s repos, their issues, pull requests and CI.'
+  }
+
+  anthropic = external 'Anthropic' {
+    description 'Runs Claude Code\'s models, used on the developer\'s Claude subscription.'
+  }
+
+  developer -> factory 'hands features to'
+  factory -> github 'opens pull requests in'
+  factory -> anthropic 'runs Claude Code on'
+}
