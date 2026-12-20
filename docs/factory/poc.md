@@ -32,3 +32,4 @@ for that host, built on what agentbox already has.
 - Optio brings a lot of features we don't think we want to use.
 - Nothing in Optio works the way we would expect.
 - What we were mainly looking for is a runtime for sessions and the ingestion of events (work).
+- Optio looks very complex for what we need.
