@@ -17,7 +17,8 @@ for that host, built on what agentbox already has.
 
 ## What we watch
 
-TODO
+- How autonomous the factory is.
+- The quality of the spec and of the solution.
 
 ## Result
 
