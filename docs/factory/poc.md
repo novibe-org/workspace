@@ -22,4 +22,10 @@ for that host, built on what agentbox already has.
 
 ## Result
 
-TODO
+### Findings
+
+- Optio's agent prompt is one-shot and assumption-driven: when a task is ambiguous, the agent
+  states its assumptions and implements anyway. That is the opposite of NoVibe, where the
+  driver agrees the spec first. Optio's plan, approval and implementation steps are where NoVibe
+  would fit natively: requirements and architecture in planning, the developer step in
+  implementation.
