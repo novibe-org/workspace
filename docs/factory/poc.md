@@ -29,3 +29,4 @@ for that host, built on what agentbox already has.
   driver agrees the spec first. Optio's plan, approval and implementation steps are where NoVibe
   would fit natively: requirements and architecture in planning, the developer step in
   implementation.
+- Optio brings a lot of features we don't think we want to use.
