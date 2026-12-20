@@ -30,3 +30,4 @@ for that host, built on what agentbox already has.
   would fit natively: requirements and architecture in planning, the developer step in
   implementation.
 - Optio brings a lot of features we don't think we want to use.
+- Nothing in Optio works the way we would expect.
