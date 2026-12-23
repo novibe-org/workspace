@@ -1,0 +1,6 @@
+views {
+  view factory {
+    title 'Factory: target landscape'
+    include *
+  }
+}
