@@ -1,11 +1,6 @@
 {
   "name": "novibe",
-  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "image": "ghcr.io/novibe-org/agentbox/devcontainer:3",
   "runArgs": ["--restart=unless-stopped"],
-  "features": {
-    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {},
-    "ghcr.io/devcontainers/features/github-cli:1": {},
-    "ghcr.io/novibe-org/agentbox/agentbox:3": {}
-  },
   "postCreateCommand": "bash .devcontainer/setup.sh"
 }
